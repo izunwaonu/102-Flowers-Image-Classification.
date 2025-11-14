@@ -1,0 +1,36 @@
+# Ignore dataset folder
+data/
+data/*
+
+# Ignore common large file types
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+
+# Node / Next.js ignores
+node_modules/
+.next/
+out/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
